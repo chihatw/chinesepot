@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "typewatch": "tsc --noEmit --watch"
   },
@@ -27,7 +27,7 @@
     "@types/pg": "^8.20.0",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
-    "eslint": "^10.6.0",
+    "eslint": "9",
     "eslint-config-next": "^16.4.5",
     "postcss": "^8.5.31",
     "tailwindcss": "^4.3.2",
